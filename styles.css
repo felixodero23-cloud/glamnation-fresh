@@ -65,11 +65,7 @@ button {
 
 .topbar .brand,
 .topbar .brand span {
-  color: #fff;
-}
-
-.topbar .brand span {
-  color: #d4eaff;
+  color: #ffeb3b;
 }
 
 .topnav {
